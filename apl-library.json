@@ -1,0 +1,20 @@
+{
+  "name": "ai_gcm",
+  "package": "ai-gcm",
+  "version": "1.0.0",
+  "title": "مكتبة ai_gcm للغة APL",
+  "description": "مكتبة ai_gcm للغة APL. كلمات عربية للغة APL تلف حزمة ai_gcm.",
+  "entry": "ai_gcm_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ai-gcm"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ai_gcm"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ai_gcm"
+}
